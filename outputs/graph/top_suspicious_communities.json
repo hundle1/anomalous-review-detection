@@ -1,0 +1,843 @@
+[
+  {
+    "rank": 1,
+    "community_id": 0,
+    "size": 32,
+    "edges": 352,
+    "density": 0.7097,
+    "mean_text_sim": 0.2409,
+    "mean_time_prox": 0.418,
+    "mean_inconsistency": 0.6304,
+    "anomaly_score": 0.4812,
+    "spam_users_in_comm": 18,
+    "spam_purity": 0.5625,
+    "sample_users": [
+      "AEBCEPDM4LQQYJVOSZ6UUCFUILEA",
+      "AEIW3FPJYRTL2ABJQNZRVELSDIHA",
+      "AF3SXLPVL5K3BGGWCSCRLX2JMSVQ",
+      "AFHBDJTBVMU6K7NAK3O2ABK3AWOQ",
+      "AFJDEBAMLWIECBJTWHZA3DXDEMWQ",
+      "AFVTDGG6H77UZAM5W4IMT5XEGVRA",
+      "AFXAMSEN6MT4WQHSXCV4JRGXWODA",
+      "AFYEGOXJPPDSHW5GI5O7V23OE4QQ",
+      "AG44X4VVAXUAWLA3BRKNQPC23M3A",
+      "AG7NXOFSDF2GXIQFDLH4MP2HSLYQ"
+    ],
+    "sample_reviews": [
+      {
+        "user_id": "AFXAMSEN6MT4WQHSXCV4JRGXWODA",
+        "product_id": "B08P58XSTQ",
+        "star_rating": 4,
+        "review_content": "I got this for my daughter and she decided to give a letter to selected friends. Unfortunately, we will need a few sets to be able to cover all of her good friends. I think this was a great idea. Friends can attend at school events with the same hair pins to show their friendship or team unity. Good gift idea!"
+      },
+      {
+        "user_id": "AFXAMSEN6MT4WQHSXCV4JRGXWODA",
+        "product_id": "B08NC4378M",
+        "star_rating": 5,
+        "review_content": "This Acetone Free Nail Polish remover is great! It works as well as acetone to remove nail polish and doesn't give off a headache-inducing smell when doing it. In fact, there is a slight perfume smell to it. The only thing to note is that it leaves the hands oily after use, but that's not a big problem at all. Highly recommended because it is much less harsh than the traditional method and even more recommended for anyone who gets a headache from the fumes."
+      },
+      {
+        "user_id": "AEIW3FPJYRTL2ABJQNZRVELSDIHA",
+        "product_id": "B071VXDS28",
+        "star_rating": 4,
+        "review_content": "These are handy little beard/Stacie combs for any bearded or mustachioed man to have on him in case of a sudden grooming emergency. They're more compact than the similar wooden beard combs and slightly thinner, so they're easier to fit in a pocket or wallet, plus each comb comes in a small clear plastic sleeve so your pocket or your wallet remains free of any residual beard oi or balm."
+      },
+      {
+        "user_id": "AEIW3FPJYRTL2ABJQNZRVELSDIHA",
+        "product_id": "B01HZN9ZIC",
+        "star_rating": 5,
+        "review_content": "First off this beard comb felt great to use. At first my beard had a few tangled hairs in it when I received this comb, but after gently working them out, this comb would just glide through my beard! The smooth rounded edges feel almost like my skin was being massaged rather than the harsh scraping feeling that cheap plastic combs provide. If anything happens to the one I bought here on Amazon, rest assured I will buy 2 more so I won't have any worries of a scraggly unkept beard in the future. In short, THIS BEARD COMB IS AWESOME!!!! :-D"
+      },
+      {
+        "user_id": "AF3SXLPVL5K3BGGWCSCRLX2JMSVQ",
+        "product_id": "B09BF7D254",
+        "star_rating": 3,
+        "review_content": "Eyebrow shapes are too big for me"
+      }
+    ]
+  },
+  {
+    "rank": 2,
+    "community_id": 30,
+    "size": 42,
+    "edges": 493,
+    "density": 0.5726,
+    "mean_text_sim": 0.2389,
+    "mean_time_prox": 0.3789,
+    "mean_inconsistency": 0.534,
+    "anomaly_score": 0.4195,
+    "spam_users_in_comm": 21,
+    "spam_purity": 0.5,
+    "sample_users": [
+      "AEGWMCKOPMYKFCBJGYG4O24USIWQ",
+      "AENQVMOL2RVWSAVPLCYIOQQIWLAA",
+      "AEQL2ENWYTRG45KEWJBADM3CJTDA",
+      "AF4UEXK5EDO5DQWGZ4L77FATH67Q",
+      "AFCIEFF4CHDQYPFDA2RSNW3Z4HZQ",
+      "AFDIZKV242TOGPHML34ITMSUAJ4A",
+      "AFGACFSN7WUTYUKFNTW4AVVZW5IQ",
+      "AFGHWIK2E4ETVNOCG7ONQVUNE2AQ",
+      "AFT7JPSWRORPIGTQM3RQJB42DHXA",
+      "AFTQZBSDKAFR2H7RD4CFMMTJPE5Q"
+    ],
+    "sample_reviews": [
+      {
+        "user_id": "AF4UEXK5EDO5DQWGZ4L77FATH67Q",
+        "product_id": "B00JEQKI2G",
+        "star_rating": 5,
+        "review_content": "Love the color and the texture. It goes on smoothly. Best I have found so far. Am looking to purchase again in another color"
+      },
+      {
+        "user_id": "AF4UEXK5EDO5DQWGZ4L77FATH67Q",
+        "product_id": "B07XNW3ZFJ",
+        "star_rating": 5,
+        "review_content": "it is exactly what i wanted"
+      },
+      {
+        "user_id": "AF4UEXK5EDO5DQWGZ4L77FATH67Q",
+        "product_id": "B07TKZVF2F",
+        "star_rating": 4,
+        "review_content": "Really cute on"
+      },
+      {
+        "user_id": "AFWYTWVGSZCO3M5IJMEQD6PG4YXQ",
+        "product_id": "B087BH3YSR",
+        "star_rating": 5,
+        "review_content": "So many packs of GREAT quality hair! My goodness I loved using this hair on my head. No tangling, no chemical smells, I still have so much left! I do my own hair and was able to extend the length and all! The hair is soft so looks natural and the compliments I continuously received. People even asked how long I've been growing my locs and what products I used to keep my hair so natural but nice. Once I'm working remote again, I'll be doing my hair like this again."
+      },
+      {
+        "user_id": "AFWYTWVGSZCO3M5IJMEQD6PG4YXQ",
+        "product_id": "B085ZRVDKP",
+        "star_rating": 5,
+        "review_content": "This nail lamp is so light weight but has more timing options and more LED lights than my last which was heavier. This gets the job done in less than the time on the timer, but you want to make sure you're 100% cured so leave them fingers or toes under tha lamp for the time needed. Lastly, I love that I have not had the wrinkle effect from this lamp. I was blaming my gel polish I used until I used that same polish under this lamp. I'm thinking it's the amount of lighting that really hits my entire finger nails."
+      }
+    ]
+  },
+  {
+    "rank": 3,
+    "community_id": 16,
+    "size": 40,
+    "edges": 530,
+    "density": 0.6795,
+    "mean_text_sim": 0.173,
+    "mean_time_prox": 0.2438,
+    "mean_inconsistency": 0.476,
+    "anomaly_score": 0.3611,
+    "spam_users_in_comm": 17,
+    "spam_purity": 0.425,
+    "sample_users": [
+      "AE3IZOMKP6YEBFGQYLZXPVANDC7Q",
+      "AE3OU3URJBSDJNKG7DBRFEJ7LNBQ",
+      "AEBGE22ZJ2OUNXDIYDBUZMWF6OHQ",
+      "AEO73KLPCR6OZSVZYJNDA55L7XQA",
+      "AERASRGV3ETKX5DIFAGTXYWXQWQQ",
+      "AEYFFJQ6FVQXL6IN3WDXI26WTD7A",
+      "AF2ZZCOQTRSLA3FT2KJ2VRBV5TIQ",
+      "AF5QGPYXZRP6PN6SRNGEC5BBUD6A",
+      "AF762K4SFFFOXPURGPR3GU72DKNQ",
+      "AFB463I2OKSTAOR6F7A2E4QBZC5Q"
+    ],
+    "sample_reviews": [
+      {
+        "user_id": "AEBGE22ZJ2OUNXDIYDBUZMWF6OHQ",
+        "product_id": "B071XQ355Y",
+        "star_rating": 1,
+        "review_content": "As the title states, this mirror started to get this weird crystalized look over the pane in the first shower - comparable to frost on windows. Then we rinsed it off and the next shower it completely fogged over. I purchased one of these a few years ago and LOVED it but this one is terrible.... Waste of money."
+      },
+      {
+        "user_id": "AEBGE22ZJ2OUNXDIYDBUZMWF6OHQ",
+        "product_id": "B074F5DVND",
+        "star_rating": 1,
+        "review_content": "I fear I received a used package... The actual product package within the set had been opened and the entire label was ripped off and unsealed. And then during my first use the pumice broke right off the brush. And I only purchased the set for said brush."
+      },
+      {
+        "user_id": "AFD426MSHTN4OQCP5PJKSXOHGIJA",
+        "product_id": "B097BSKSQW",
+        "star_rating": 5,
+        "review_content": "LOOOVE THIS COMBO! I haven\u2019t used a shampoo and conditioner that makes my hair stay soft and clean for as long as this one does. I don\u2019t like haven\u2019t to wash my hair every day or every other day, because of how busy life gets. This stuff lasts for me up to five days!! I have thick straight/slight wave hair. I also pair it with their Ghost Oil and Leave In Conditioning spray."
+      },
+      {
+        "user_id": "AFD426MSHTN4OQCP5PJKSXOHGIJA",
+        "product_id": "B071XQ355Y",
+        "star_rating": 5,
+        "review_content": "It does fog, but I like have a mirror in my shower so I live with it."
+      },
+      {
+        "user_id": "AE3OU3URJBSDJNKG7DBRFEJ7LNBQ",
+        "product_id": "B087CPVVHN",
+        "star_rating": 5,
+        "review_content": "I ordered this for myself. I have been shaving my head for over 20 years and this is the first electric that looked like it might actually work without making an all-day job of it. So far it works quite well, and the added componenets make it even more versatile... Happy Father's Day to me!"
+      }
+    ]
+  },
+  {
+    "rank": 4,
+    "community_id": 7,
+    "size": 62,
+    "edges": 1147,
+    "density": 0.6066,
+    "mean_text_sim": 0.131,
+    "mean_time_prox": 0.231,
+    "mean_inconsistency": 0.5027,
+    "anomaly_score": 0.3438,
+    "spam_users_in_comm": 24,
+    "spam_purity": 0.3871,
+    "sample_users": [
+      "AEAEPXJFY4PNFJV7LZ3EQHJIV7KQ",
+      "AEBGEGAF37JR6JKKBWYPUYA2CPTQ",
+      "AEBIP6UFVV2PA346RUUYPYRYZOFQ",
+      "AECPEMR5CAMPDKNTRTQW6YLZP43Q",
+      "AEK47BIDF4WC6GRVTI3NHH3PI44A",
+      "AEKLFZCANNNU6GYVRDK65IAMFAKA",
+      "AEM2S5JR23KOP323TU26TXVZJKOQ",
+      "AEQK7I5Y3D43HP2PR7J4EOLCILYA",
+      "AER3LABIN3T24BJ3A7UN6KXKA4UQ",
+      "AERFEEURYGVQAOASLWM7XEMG7EEA"
+    ],
+    "sample_reviews": [
+      {
+        "user_id": "AHISU6WTZZJNNVYK5A5UITDIWCNQ",
+        "product_id": "B09NKFQL53",
+        "star_rating": 5,
+        "review_content": "[[VIDEOID:f989859dba437111dda043bac274e8c6]] This is really good for my hair because my hair tends to break easily. These are velvet covered and very soft. They are so easy to use. All you do is open up, put your hair in it and close it up. They are well made and great colors. On the inside are these teeth all the way around it that grab on to your hair really good."
+      },
+      {
+        "user_id": "AHISU6WTZZJNNVYK5A5UITDIWCNQ",
+        "product_id": "B0893J6BP8",
+        "star_rating": 5,
+        "review_content": "As I get older my skin seems to be drier and itchier. I can no longer reach all my back area and this loofah brush is great for getting those areas. It is always fun to watch how big it can get in water. Not only does it clean my back but it also feels like a massager. It has a wooden handle that is removable and a rope through the handle to hang it in the shower. It is very well made."
+      },
+      {
+        "user_id": "AHISU6WTZZJNNVYK5A5UITDIWCNQ",
+        "product_id": "B0854RJQ9B",
+        "star_rating": 5,
+        "review_content": "I am so happy that I finally have a flat iron to take with me when I travel to Greece this spring, it is my 1st dual voltage hair appliance so I am quite excited to test it out there. My hair has a mind of its own, so I have to keep it straightened. It is pretty light weight and I really like the black color with the rose gold accents. It heats up very fast and really left my hair smooth and silky. So far I am very happy with it and to me the true test will be when I go overseas. As you can see in my picture it has an infrared light strip in the center of the straightener."
+      },
+      {
+        "user_id": "AHISU6WTZZJNNVYK5A5UITDIWCNQ",
+        "product_id": "B07KFNQ33H",
+        "star_rating": 5,
+        "review_content": "I had bought myself a heat cap for my hair because my hair is dry and it has really been thinning since I started becoming middle aged. My sister gave me this deep condition protein hair mask a few months ago to try. I have been using it once a week and my hair is definitely a lot softer and shinier. The one thing that really sticks out is the smell, it is very pleasant and not over powering."
+      },
+      {
+        "user_id": "AHISU6WTZZJNNVYK5A5UITDIWCNQ",
+        "product_id": "B01N64FZ1D",
+        "star_rating": 5,
+        "review_content": "My husband and I are getting ready to take a trip abroad. I was worried about what I would use on my hair, because it has a mind of its own. He surprised me and bought me this flat iron for our trip since it is dual voltage. I have thin hair, but I have a lot of hair and with this having temperatures from 230 to 450 degrees I usually only have to set it at 350 for my type of hair to get it straight. It have a very nice LCD display that is very easy to read. This is a 1 inch ceramic tourmaline flat iron. It worked great in my hair making it very soft, shiny and smooth and it was done very quickly. I also like that it has an auto shut off, since I can easily get distracted. It comes with a very pretty satin drawstring bag, that will be great for putting it in my luggage."
+      }
+    ]
+  },
+  {
+    "rank": 5,
+    "community_id": 24,
+    "size": 54,
+    "edges": 846,
+    "density": 0.5912,
+    "mean_text_sim": 0.1334,
+    "mean_time_prox": 0.2203,
+    "mean_inconsistency": 0.4675,
+    "anomaly_score": 0.3283,
+    "spam_users_in_comm": 21,
+    "spam_purity": 0.3889,
+    "sample_users": [
+      "AE2HVMLE5OSTMA67OESI7GSXI5YQ",
+      "AE4WVBOMTPQ3UNQOQJYV3JP5IAUQ",
+      "AEBB3RENEKUXAAGGYDKJTP67C7NA",
+      "AEDBFISOZVFRWQPQWLGJMBUA547A",
+      "AEG6N3O2D7FIA26MQ3TZRXUZ5DLA",
+      "AEMMARDV3C4VW32MW2E2WH3ZQXXA",
+      "AETWMO7PYUD7MUO6MF67YQ3JLF2Q",
+      "AEWG6HVCWJ5ADHYEPTVTVP3OBBAQ",
+      "AEXBPKDIVQQRJIHAH7INYNCRJ7DA",
+      "AEXHP5HEWNZVAIGN3AR6U2DIKXLQ"
+    ],
+    "sample_reviews": [
+      {
+        "user_id": "AGCIVWJ6LU3PHEAM5PNCRYKL4PNA",
+        "product_id": "B019SXI1WS",
+        "star_rating": 1,
+        "review_content": "This doesn't even feel like hair, to be honest it feels like it's probably mostly animal hair, tried Co washing with conditioner, and hair is extremely dry and lackluster, I found several pom pom string foil like pieces of plastic coming straight from the weft which means it's full of fake fillers just don't waste your time with this brand, the seller was very quick to contact me the first time, As this is the Second time buying this hair from this company, andthey promised to send me some high quality free sample bundles but seller wanted me to take down my bad review before sending me the hair, typical, so overall , product and customer service just isn't worth the time. Will be returning and never trying again."
+      },
+      {
+        "user_id": "AGCIVWJ6LU3PHEAM5PNCRYKL4PNA",
+        "product_id": "B073FBJRTM",
+        "star_rating": 1,
+        "review_content": "[[VIDEOID:7ee63f78a74967b5f0b1949c61dff147]] The packaging and gifts were on point, but the hair itself? Total crap, bundles were dry, and full of plastic fillers, I found one huge golden piece of twine or some kind of something, almost immediately. Sent it back as fast as I received it. Don't waste your money ladies."
+      },
+      {
+        "user_id": "AGLL2LGMWCNPBBMHVNYXQ3PCREFQ",
+        "product_id": "B01AJ4A4CA",
+        "star_rating": 5,
+        "review_content": "The Silicon Devices 150 Watt Power Inverter allows you to power up all of your devices when you're on the road. This can be especially useful if you have a family and they have brought a lot of different devices with them for the trip and you want to make sure that they can always keep them charged up. The inverter is small and compact but still manages to provide you with enough power to be able to charge up most devices such as a laptop, as well as mobile devices like phones and tablets. You'll find that it has one AC outlet that lets you plug in any standard device that isn't powered by USB, such as a laptop. It also have two USB ports that can be used to power up your mobile devices. One of the USB ports has an output of 2.1 Amps, while the other is 1.0 Amps. Both of these are fast enough to charge most phones and tablets, however if you want to get the fastest charge then I would recommend using the 2.1 Amp port for tablets and phones with larger batteries and save the lower 1.0 Amp port for devices that require less power to charge. I have tested this out in my vehicle and I like how small and compact this thing is compared to our old inverter. It is about half of the size and still manages to have the same 150 Watt rating. I have also tried to plug in a standard USB charging hub to the AC port to test out the charge speed with more devices connected to it and that worked out great. If you have a lot more devices then those two ports can charge, then I would highly recommend picking up a hub to go with this thing. I did receive this to test out and provide feedback on but my review is honest and I do like this having this inverter in my vehicle for trips."
+      },
+      {
+        "user_id": "AGLL2LGMWCNPBBMHVNYXQ3PCREFQ",
+        "product_id": "B014IB7B6C",
+        "star_rating": 5,
+        "review_content": "I chose to get the style #2 pack of temporary tattoos. This comes with 5 seperate sheets of tattoo's, and each tatoo is unique in it's own way. The tattoos are all FDA approved as non-toxic and as such can be used anywhere on your skin without any worries. This is something to keep in mind if you look for any product that goes on your skin. The tattoos are all supposedly inspired by what celebrities have, however there is none that I can recognize, but I'm sure they are correct. To apply the tattoo of your choice, just look for the one you want, cut it out from one of the sheets, peel off the clear plastic and then place it face down on the body part where you want the tattoo. Next, use a washcloth that is wet and place it over the tattoo for 20-30 seconds and you can now peel back the paper and you will notice that it has transferred perfectly. I've tried a lot of the ones I received and they all went on without any issues or with any only partially transferring like I've experienced with other temporary tattoos in the past. The tattoos are unique, high quality, non-toxic and they come with a 30 day money back guarantee with no questions asked. Just tell them you want your money back, and they'll refund you which means there is no risk to buying these awesome tattoos! Disclaimer: I received this product at a free or discounted rate in exchange for my review. My review is my own honest opinion and isn't influenced in any way. If you have any questions then I'll be happy to answer them if at all possible. If you think this review was helpful, please click that it was helpful. Thank you."
+      },
+      {
+        "user_id": "AGQXJBRN5YSDIRAYFXKDWQYQOZ5A",
+        "product_id": "B0009MFUN6",
+        "star_rating": 4,
+        "review_content": "Terrifc razor, and one I would buy again. But I would buy it without the cleaning system. While the cleaner does give the razor a \"New\" feeling when you use it, it is bulky and inconvenient to store and expensive to run considering the liquid usage."
+      }
+    ]
+  },
+  {
+    "rank": 6,
+    "community_id": 12,
+    "size": 59,
+    "edges": 1286,
+    "density": 0.7516,
+    "mean_text_sim": 0.1036,
+    "mean_time_prox": 0.1465,
+    "mean_inconsistency": 0.4323,
+    "anomaly_score": 0.3123,
+    "spam_users_in_comm": 20,
+    "spam_purity": 0.339,
+    "sample_users": [
+      "AE2ZYSOMKHFOLBPQCHLYA5HRRZ3A",
+      "AE3ZLPDBT7OEVJ4NWIQMC4P6FOKQ",
+      "AE72BWERNXVYF3QU3GAYG6JE2USQ",
+      "AEAOC7KFARDBJDNOIHZJMW3WD37A",
+      "AEHNRIRHKXUWYPIEPZ3HTSJQUAYA",
+      "AEKOCCNI4UBKVRSD4ISXDEBLG3KA",
+      "AETB62XZJ5WVKESTF7USQPQWW7KQ",
+      "AETCIDFSS4RJX5HV4SMN2V2JEISQ",
+      "AEWWRXRTBKAQUNBCBY2PPCTN6PSQ",
+      "AEYMRSTZWVN4VQ3OZGE2KJQWZECA"
+    ],
+    "sample_reviews": [
+      {
+        "user_id": "AHRTGLFRNJCVT6BKJEMDWOF4F7PA",
+        "product_id": "B0773VWSZY",
+        "star_rating": 5,
+        "review_content": "It didn't knock me off my feet but I'd buy it again. It's just a nice scent. I'm being average in my review because it's just that...average."
+      },
+      {
+        "user_id": "AHRTGLFRNJCVT6BKJEMDWOF4F7PA",
+        "product_id": "B00XYM8CH4",
+        "star_rating": 5,
+        "review_content": "Smells playful and cute. I don't think sexy when I wear this but it's a nice day scent. I would buy again."
+      },
+      {
+        "user_id": "AHRTGLFRNJCVT6BKJEMDWOF4F7PA",
+        "product_id": "B00XYMNZXA",
+        "star_rating": 5,
+        "review_content": "You will not regret getting this oil. It lasts hours and smells great!"
+      },
+      {
+        "user_id": "AHRTGLFRNJCVT6BKJEMDWOF4F7PA",
+        "product_id": "B00XYM2586",
+        "star_rating": 3,
+        "review_content": "I found the fragrance to be nice but it only lasts a few hours. For this reason, I won't be reordering."
+      },
+      {
+        "user_id": "AH735CTR35AJSELBNBRP5S5R52XQ",
+        "product_id": "B0757Z9V13",
+        "star_rating": 5,
+        "review_content": "I love these I have a yellow, purple, and now pink one and waiting to get a pretty blue one."
+      }
+    ]
+  },
+  {
+    "rank": 7,
+    "community_id": 5,
+    "size": 81,
+    "edges": 1901,
+    "density": 0.5867,
+    "mean_text_sim": 0.0797,
+    "mean_time_prox": 0.1337,
+    "mean_inconsistency": 0.3849,
+    "anomaly_score": 0.2635,
+    "spam_users_in_comm": 23,
+    "spam_purity": 0.284,
+    "sample_users": [
+      "AE2UZEAZHHQWUL6IKK2WEJFP22QA",
+      "AEAZPVJA3QIYR7W7LS32NRQC67OQ",
+      "AEBDCKHLJ5BNTLW54NGLK2BSKE4A",
+      "AEEF7JV2NXQDTMN2AL25QHJWM7EA",
+      "AEFOMVTQ3WFX2M4IFPBF63SXD3MQ",
+      "AEGEDZBZGG273BDARTRXNMIOMOPA",
+      "AEJPNY5NA2SYLZF7Z22BAYMP4VEA",
+      "AEPZ77JSXFUNF3UNENDRDBAB5KYQ",
+      "AER7FH6ZJQZRILBGFUYP7SWYO5SA",
+      "AERSNJZEQYOVTFCGCYY6VQP7X2TA"
+    ],
+    "sample_reviews": [
+      {
+        "user_id": "AEJPNY5NA2SYLZF7Z22BAYMP4VEA",
+        "product_id": "B07ZJKVVLW",
+        "star_rating": 5,
+        "review_content": "This product comes with a brow razor and stencils for filling in eyebrows. The color chestnut is good for brown browns & it goes on nicely without being too heavy a color."
+      },
+      {
+        "user_id": "AEJPNY5NA2SYLZF7Z22BAYMP4VEA",
+        "product_id": "B01IAEZ6ME",
+        "star_rating": 4,
+        "review_content": "Nice color and helps make lashes look fuller and lusher"
+      },
+      {
+        "user_id": "AGTMKLP2B4TVMRIXA7SBWOIDJYVQ",
+        "product_id": "B00GAFKRX4",
+        "star_rating": 3,
+        "review_content": "I did not like this. I normally buy this product and was surprised when I opened the package. It was so hard to get the whole net to cover my head. There is absolutely no stretch. It did what it had to do because it was my last option, but I will not order this again \ud83d\ude15"
+      },
+      {
+        "user_id": "AGTMKLP2B4TVMRIXA7SBWOIDJYVQ",
+        "product_id": "B0736PGQB8",
+        "star_rating": 4,
+        "review_content": "It was nice. It didn\u2019t last more than a month. It kinda lost its luster and ability to keep a curl. However, with a little help of products , it was a beautiful outcome"
+      },
+      {
+        "user_id": "AFM42XLR6RCXMBUFU3KEKA3HRXKA",
+        "product_id": "B087YW7L2J",
+        "star_rating": 2,
+        "review_content": "Unfortunately, these aren't well-made. First use, 3 (of 12 that I used) broke. The little black elastic pulled right out of the snap-in top. If the \"catch\" on the elastic was larger, it probably wouldn't have happened. I'm annoyed simply because I bought it mainly for the larger size, and am down 3 curlers already. Should've gone with a more expensive brand."
+      }
+    ]
+  },
+  {
+    "rank": 8,
+    "community_id": 8,
+    "size": 63,
+    "edges": 708,
+    "density": 0.3625,
+    "mean_text_sim": 0.1182,
+    "mean_time_prox": 0.1706,
+    "mean_inconsistency": 0.3969,
+    "anomaly_score": 0.2542,
+    "spam_users_in_comm": 16,
+    "spam_purity": 0.254,
+    "sample_users": [
+      "AE2RNSFF4S2QGSPKVZIQBAA2DTJQ",
+      "AE5NASNVM5XW5ZVK7KY4R4Q5JBFQ",
+      "AEG7I7PS7ROTUCINTX5VM4PVOPYQ",
+      "AEGF2A6RISPT67ADUFPCAMJEARYA",
+      "AELFF5PGI25HPKEMKPZEUA3VKWNQ",
+      "AEML3FTOE7IEMXPRQWFUI25PG7TA",
+      "AEPTMSXIXG4EH7WORWR73TSR6HRA",
+      "AEQ4YRQ6YMUIF2EVPB45Y6OOU6KQ",
+      "AERJ2ZFPMQZ7VDV33ZUOMQNSJIZQ",
+      "AESLKKZBYD7EERS7O63LMTP2K7MA"
+    ],
+    "sample_reviews": [
+      {
+        "user_id": "AERJ2ZFPMQZ7VDV33ZUOMQNSJIZQ",
+        "product_id": "B078R1YZ3P",
+        "star_rating": 5,
+        "review_content": "If you happen to have been a henna head, and you are growing out the salt and pepper gray, this is the perfect shade. Love the packaging and the angle of the pencil and the brush that gives custom subtlety."
+      },
+      {
+        "user_id": "AERJ2ZFPMQZ7VDV33ZUOMQNSJIZQ",
+        "product_id": "B06XK8Z26Z",
+        "star_rating": 5,
+        "review_content": "Perfect for combing a bit of hair spray through unruly eyebrows!"
+      },
+      {
+        "user_id": "AERJ2ZFPMQZ7VDV33ZUOMQNSJIZQ",
+        "product_id": "B01N00UFDV",
+        "star_rating": 5,
+        "review_content": "Incredibly high quality nail lacquer that is so reasonably priced! Most colors only require one coat for coverage over base and then top coat. I use a holographic top coat, and this looks far more stunning than the pricey lacquer I bought before. Totally hooked. I'm good with the ingredients as well. So happy with this purchase!"
+      },
+      {
+        "user_id": "AFAD2CQI2R3WDRGUYWPOKCI4FMOQ",
+        "product_id": "B085T35K5K",
+        "star_rating": 3,
+        "review_content": "This is by far the worse magnetic eyelash kit I have used to date!! I\u2019ve had many ones I have tried out and and I\u2019m no novice to this process, so it\u2019s not user error. This magnetic eyeliner is terrible and does not stick for an hr yet along all day... either pair the lashes with a different eyeliner glue or buy a different set period"
+      },
+      {
+        "user_id": "AFAD2CQI2R3WDRGUYWPOKCI4FMOQ",
+        "product_id": "B08PF914XC",
+        "star_rating": 3,
+        "review_content": "Giving three stars because it is very thin and short...way overpriced for the quality I\u2019m only keeping because I don\u2019t like to return hair just for them to send to someone else."
+      }
+    ]
+  },
+  {
+    "rank": 9,
+    "community_id": 35,
+    "size": 5,
+    "edges": 6,
+    "density": 0.6,
+    "mean_text_sim": 0.0484,
+    "mean_time_prox": 0.2526,
+    "mean_inconsistency": 0.2176,
+    "anomaly_score": 0.2432,
+    "spam_users_in_comm": 0,
+    "spam_purity": 0.0,
+    "sample_users": [
+      "AE5WHVYEMTEA6TEIFYMWU26KL4MQ",
+      "AENJJYX7HYPB6SR4C3YZSP7YVBGQ",
+      "AETFLF7XV4LARAPSZZMDUAEFYTIQ",
+      "AGEVAVBPYZZECERIJIMDBOD52HLA",
+      "AHZVPUR53366NAZ3FOR27WVRXFFQ"
+    ],
+    "sample_reviews": [
+      {
+        "user_id": "AGEVAVBPYZZECERIJIMDBOD52HLA",
+        "product_id": "B091Y2FY7X",
+        "star_rating": 1,
+        "review_content": "The quality is really cheap. Does nothing, look hilarious and awkward if u has midium long hair, waste my time and money , i still love my iron curling one"
+      },
+      {
+        "user_id": "AGEVAVBPYZZECERIJIMDBOD52HLA",
+        "product_id": "B0788Z36JV",
+        "star_rating": 1,
+        "review_content": "A brush come out easy"
+      },
+      {
+        "user_id": "AETFLF7XV4LARAPSZZMDUAEFYTIQ",
+        "product_id": "B07X4G2QNK",
+        "star_rating": 5,
+        "review_content": "This product really does work for oil control. It\u2019s a small bottle but it lasts a long time, you don\u2019t need a large amount at all. I also love how the inkey list tells you when to apply the product, day, night, and in which step of your routine. Highly Recommend."
+      },
+      {
+        "user_id": "AETFLF7XV4LARAPSZZMDUAEFYTIQ",
+        "product_id": "B091Y2FY7X",
+        "star_rating": 1,
+        "review_content": "It does not stay on your head, very difficult to work with. I sent back."
+      },
+      {
+        "user_id": "AHZVPUR53366NAZ3FOR27WVRXFFQ",
+        "product_id": "B091Y2FY7X",
+        "star_rating": 1,
+        "review_content": "I'm not sure who would wear something like this to bed but I will say that at least I got to laugh upon purchasing. I tried to utilize this item as the directions stated and just felt like an idiot. I was able to put it on my head and wrap the ends of my hair around it but they did not stay very well especially not long enough to become dry enough to have the way that they say it's going to give my hair. Basically it's just a piece of Styrofoam in a tubular shape wrapped in material. It would have been better if perhaps the material the item was made out of wrap around your head but the styrofoam doesn't stay put. It was extremely frustrating trying to get it to even do what it was supposed to do let alone get it to do it. I can't imagine what it cost him to make this product but whatever it was it isn't worth whatever the purchase price would be even if it were a penny. This item needs to be taken off the shelves. I would not recommend."
+      }
+    ]
+  },
+  {
+    "rank": 10,
+    "community_id": 39,
+    "size": 6,
+    "edges": 15,
+    "density": 1.0,
+    "mean_text_sim": 0.0266,
+    "mean_time_prox": 0.0841,
+    "mean_inconsistency": 0.1933,
+    "anomaly_score": 0.2399,
+    "spam_users_in_comm": 0,
+    "spam_purity": 0.0,
+    "sample_users": [
+      "AE4NGFVEL6OOETK6QPYJHZCEW3AA",
+      "AEDTU5LMHY7Y2UFNMDJ4OQ2FSN6Q",
+      "AF3CTV7JFHMWRNOYEJQE3VOFZN6A",
+      "AFOH6WW4T4LMKKK2Z4N5LBDDVHTA",
+      "AFW2F5CQDJEPKZF4OXSO5NNYOHQA",
+      "AH24JWP4CL3A4YYRHH22CFFUTCSQ"
+    ],
+    "sample_reviews": [
+      {
+        "user_id": "AH24JWP4CL3A4YYRHH22CFFUTCSQ",
+        "product_id": "B087V5JLKM",
+        "star_rating": 5,
+        "review_content": "Cosmolive, with their motto \"more than just a fragrance\". Not sure about the motto, as I'm pretty sure these are just a fragrance. With such a promising catch-phrase, I was expecting ladies (or men, pick your poison) to jump out of every crack and crevice around me asking where I got this magical potion. To my great dismay, nothing happened when I gave a couple quick squirts to test it out, other than my room filling with a nice, soft scent. Overall, pretty much as I expected. Nice scent, not too overpowering, decent price, and quick shipping."
+      },
+      {
+        "user_id": "AH24JWP4CL3A4YYRHH22CFFUTCSQ",
+        "product_id": "B087V455CL",
+        "star_rating": 5,
+        "review_content": "Cosmolive, with their motto \"more than just a fragrance\". Not sure about the motto, as I'm pretty sure these are just a fragrance. With such a promising catch-phrase, I was expecting ladies (or men, pick your poison) to jump out of every crack and crevice around me asking where I got this magical potion. To my great dismay, nothing happened when I gave a couple quick squirts to test it out, other than my room filling with a nice, soft scent. Overall, pretty much as I expected. Nice scent, not too overpowering, decent price, and quick shipping."
+      },
+      {
+        "user_id": "AF3CTV7JFHMWRNOYEJQE3VOFZN6A",
+        "product_id": "B087V455CL",
+        "star_rating": 5,
+        "review_content": "I recommended as a female gift, it\u2019s not expensive, well packed and smells good."
+      },
+      {
+        "user_id": "AF3CTV7JFHMWRNOYEJQE3VOFZN6A",
+        "product_id": "B087V4L3G3",
+        "star_rating": 5,
+        "review_content": "My wife really liked it."
+      },
+      {
+        "user_id": "AFW2F5CQDJEPKZF4OXSO5NNYOHQA",
+        "product_id": "B087V5JLKM",
+        "star_rating": 5,
+        "review_content": "Smells like a cloud"
+      }
+    ]
+  },
+  {
+    "rank": 11,
+    "community_id": 22,
+    "size": 10,
+    "edges": 14,
+    "density": 0.3111,
+    "mean_text_sim": 0.1206,
+    "mean_time_prox": 0.2527,
+    "mean_inconsistency": 0.2466,
+    "anomaly_score": 0.2266,
+    "spam_users_in_comm": 0,
+    "spam_purity": 0.0,
+    "sample_users": [
+      "AE7VVN7AZCOXBRWDYINPEPLYOL7A",
+      "AEAS6OFU7OIGOZORQWJ65SK4M6GQ",
+      "AEITSDIBOHQMPK7GDJIIT4B3TMOQ",
+      "AERMEY75NEUA5YMODONVRGZDG6MQ",
+      "AFEJ4SOVK6QQA5Y3LBM4YYBIPRPQ",
+      "AGAV6HK6EU4HQFATSY4U6OOVCVZQ",
+      "AGQJCDQUR3WIMNHIIXOU6UA62UGQ",
+      "AGWZOFHUROVNPSG23LKCBMENU4QQ",
+      "AHPG65LKS3QKRWDUWAKZNLEK5RZQ",
+      "AHPG65LKS3QKRWDUWAKZNLEK5RZQ_1"
+    ],
+    "sample_reviews": [
+      {
+        "user_id": "AGQJCDQUR3WIMNHIIXOU6UA62UGQ",
+        "product_id": "B07XD7JM84",
+        "star_rating": 2,
+        "review_content": "I was disappointed with the quality of these lashes. The liner was also very dry, maybe it was old, and difficult to apply. It's hard to find good lashes!"
+      },
+      {
+        "user_id": "AGQJCDQUR3WIMNHIIXOU6UA62UGQ",
+        "product_id": "B07TSS6D6W",
+        "star_rating": 5,
+        "review_content": "I'm pleasantly surprised about how easy these were to apply! I'm tired of false eyelash glue so I decided to try these. I love them! Great price too! I will definitely buy these again."
+      },
+      {
+        "user_id": "AFEJ4SOVK6QQA5Y3LBM4YYBIPRPQ",
+        "product_id": "B09GXTWSC2",
+        "star_rating": 5,
+        "review_content": "Works but do it exactly like it says to use it and be careful if you have fine hair"
+      },
+      {
+        "user_id": "AFEJ4SOVK6QQA5Y3LBM4YYBIPRPQ",
+        "product_id": "B0998CMTQZ",
+        "star_rating": 5,
+        "review_content": "The easiest thing I have ever used for my brows"
+      },
+      {
+        "user_id": "AEAS6OFU7OIGOZORQWJ65SK4M6GQ",
+        "product_id": "B0994HWXVV",
+        "star_rating": 1,
+        "review_content": "Not a good purchase...sent it back"
+      }
+    ]
+  },
+  {
+    "rank": 12,
+    "community_id": 41,
+    "size": 5,
+    "edges": 8,
+    "density": 0.8,
+    "mean_text_sim": 0.1016,
+    "mean_time_prox": 0.123,
+    "mean_inconsistency": 0.0622,
+    "anomaly_score": 0.201,
+    "spam_users_in_comm": 0,
+    "spam_purity": 0.0,
+    "sample_users": [
+      "AG5WOCRKVAOBSIVUZFLH7473K64A",
+      "AGATSNS4G3GULO2QXBODJIBHWDWA",
+      "AGW2SLWHEUKBJ7ITVHTYHP6ACCYA",
+      "AHB5IECSI4PQAXFYN4YBKXTLM37A",
+      "AHG7IWPIBS54A6FYXE6B5PXPG3AQ"
+    ],
+    "sample_reviews": [
+      {
+        "user_id": "AGATSNS4G3GULO2QXBODJIBHWDWA",
+        "product_id": "B0741CMDQ1",
+        "star_rating": 5,
+        "review_content": "This nose pore strips are so different than other strips. This strips provide you 3 steps to follow. Super easy and more effective than other brand for sure. I can totally see the before and after on my nose. I don't want to upload photos because its too terrible, which means strip working super great!"
+      },
+      {
+        "user_id": "AGATSNS4G3GULO2QXBODJIBHWDWA",
+        "product_id": "B074C2VS29",
+        "star_rating": 5,
+        "review_content": "I think this mask is going to be too good to be a Mothers Day gift. Good fragrance, very moist.The real leaf is attached to the mask."
+      },
+      {
+        "user_id": "AGATSNS4G3GULO2QXBODJIBHWDWA",
+        "product_id": "B079D7R8XR",
+        "star_rating": 5,
+        "review_content": "I think this mask is going to be too good to be a Mothers Day gift. Good fragrance, very moist.The real leaf is attached to the mask."
+      },
+      {
+        "user_id": "AHB5IECSI4PQAXFYN4YBKXTLM37A",
+        "product_id": "B01N9LZ3YJ",
+        "star_rating": 5,
+        "review_content": "People tell me my skin is really awesome but I know that they are going a bit overboard. In all seriousness, my skin is on the dry side. Well\u2026 it got super dry because the heater is on 24/7 AND!!!! That\u2019s why I couldn\u2019t wait for this product to come. The first thing that stood out was its neat packaging (thank you seller by the way). Trust me, use this and wait for the next day and see what wonders it does to your skin. My face felt brighter and moist. Also, after using this mask pack, it feels my makeup looked and applied better on my skin. I highly recommend this product if you want baddass skin."
+      },
+      {
+        "user_id": "AHB5IECSI4PQAXFYN4YBKXTLM37A",
+        "product_id": "B079D7R8XR",
+        "star_rating": 5,
+        "review_content": "When you feel like your skin needs rejuvenation and rest, the mugwort mask pack is probably a perfect fit. At first, I didn\u2019t even know what a mugwort was, I had to look it up. It is used for many things and it seems like its very healthy for you as well. I used it when my face broke out into a mild rash and after using the mask, my face cooled and cleared up. And it smells really fresh too! Its pretty cool to see actual mugworts on the mask pack as well."
+      }
+    ]
+  },
+  {
+    "rank": 13,
+    "community_id": 23,
+    "size": 59,
+    "edges": 241,
+    "density": 0.1409,
+    "mean_text_sim": 0.0547,
+    "mean_time_prox": 0.1614,
+    "mean_inconsistency": 0.2126,
+    "anomaly_score": 0.147,
+    "spam_users_in_comm": 0,
+    "spam_purity": 0.0,
+    "sample_users": [
+      "AE4CYWLUITWL2P66PDX6SJS45EJQ",
+      "AE4ONNA4L7IB7BAFFOCAFSGP2OEQ",
+      "AE5IKHVHOEIRDLOD2JRIFNTAZLUA",
+      "AEBIGV4GSCAWJADLCU7U27WDNA4Q",
+      "AEC2WT2VVJN5ELFWU7F3BCGS5EAQ",
+      "AEFLPDUIRUQ2YVMAZAVFERKPZHOQ",
+      "AEG2MHQKSJSZSJFZ6T4WZP627BIA",
+      "AEGDRYSZZI4JS6X5F2OLZ2JGTVHA",
+      "AEKROF5RUPN4AFVTVUOVEUIHTVIA",
+      "AEL3JMUVYA5WUJTX4KBECTICNBUA"
+    ],
+    "sample_reviews": [
+      {
+        "user_id": "AFW3NVR24WTBFSJH3U75T2MZBSGQ",
+        "product_id": "B00VKEPCBC",
+        "star_rating": 5,
+        "review_content": "I switched to Primal Pit Paste over a year ago. I was worried about all the ingredients that are in the drug store brands and I was starting to get rashes from my antiperspirant. I was scared to quit using antiperspirant because I live in Las Vegas and I sweat a lot. Since I switched to Primal Pit Paste I have no worries about ingredients, I feel drier than before, no rashes and no problems with body order. I love this product!"
+      },
+      {
+        "user_id": "AFW3NVR24WTBFSJH3U75T2MZBSGQ",
+        "product_id": "B00V8ZCT1Y",
+        "star_rating": 5,
+        "review_content": "I switched from an antiperspirant to this just about a year ago. I don't seem to sweat as much and I never smell. It takes a little bit to get used to using a \"paste\" but I really like it. I also don't need to use it every day."
+      },
+      {
+        "user_id": "AEC2WT2VVJN5ELFWU7F3BCGS5EAQ",
+        "product_id": "B071V51K7V",
+        "star_rating": 2,
+        "review_content": "I should have sent it back, haven't noticed any difference."
+      },
+      {
+        "user_id": "AEC2WT2VVJN5ELFWU7F3BCGS5EAQ",
+        "product_id": "B00TKJET7W",
+        "star_rating": 5,
+        "review_content": "I really loved this face cream, it made my face feel really soft and helped my makeup go on smooth! I especially liked when I put it on at night and then in the morning my face felt really great!"
+      },
+      {
+        "user_id": "AHAXGLUHN75VLLYVSRRA4MS5MX6Q",
+        "product_id": "B07VXZVXRX",
+        "star_rating": 2,
+        "review_content": "Eh.. no point gel polish remover is so much better."
+      }
+    ]
+  },
+  {
+    "rank": 14,
+    "community_id": 3,
+    "size": 3024,
+    "edges": 46967,
+    "density": 0.0103,
+    "mean_text_sim": 0.0869,
+    "mean_time_prox": 0.1805,
+    "mean_inconsistency": 0.181,
+    "anomaly_score": 0.1317,
+    "spam_users_in_comm": 0,
+    "spam_purity": 0.0,
+    "sample_users": [
+      "AE225THXPLSO5QQ3PHQP7SPETM2A",
+      "AE23NZUELB4BYWLHKWJXAS73PTSQ",
+      "AE23ZBUF2YVBQPH2NN6F5XSA3QYQ",
+      "AE2574JZ364UOAJLH6PSRHJPQ4TA",
+      "AE26TJIUT4NPM7C6QQCCN7R5RAKQ",
+      "AE2AJ6WBM2GTJOTL3R6EY5WUXD6A",
+      "AE2B5CUQIA5ULZCR34UOPOXROEPA",
+      "AE2CTGO6AY2I3UPRSR63XKQZVEOQ",
+      "AE2CX34DRNSFFZDLWRTX4IG3W5EQ",
+      "AE2D3Q6344PXSYHU6VSW3HYTHH7Q"
+    ],
+    "sample_reviews": [
+      {
+        "user_id": "AGKHLEW2SOWHNMFQIJGBECAF7INQ",
+        "product_id": "B00YQ6X8EO",
+        "star_rating": 5,
+        "review_content": "This spray is really nice. It smells really good, goes on really fine, and does the trick. I will say it feels like you need a lot of it though to get the texture I want. I have a lot of hair, medium thickness. I am comparing to other brands with yucky chemicals so I'm gonna stick with this. Try it!"
+      },
+      {
+        "user_id": "AGKHLEW2SOWHNMFQIJGBECAF7INQ",
+        "product_id": "B081TJ8YS3",
+        "star_rating": 4,
+        "review_content": "This product does what I need it to do, I just wish it was odorless or had a soft coconut smell. Having my head smell like an orange coffee is offputting. (granted, I did know the smell was described but I was hoping it would be light)"
+      },
+      {
+        "user_id": "AFSKPY37N3C43SOI5IEXEK5JSIYA",
+        "product_id": "B08P2DZB4X",
+        "star_rating": 5,
+        "review_content": "This is perfect for my between salon visits. I have been using this now twice a week for over a month and I absolutely love it! My skin looks amazing and feels super smooth and silky. This is also super easy to use (just follow instructions). I can see already that I will begin expanding the time between visits which will definitely help me save money in the long run. Highly recommend!"
+      },
+      {
+        "user_id": "AFSKPY37N3C43SOI5IEXEK5JSIYA",
+        "product_id": "B086QY6T7N",
+        "star_rating": 5,
+        "review_content": "I get Keratin treatments at the salon at least 3-4 times a year (would do it more often if I could afford it). I am always in the market to use products that can help extend my salon visits. This Keratin shampoo is really nice. It is sulfate free (which is the first thing I look for ) and makes my hair feel silky smooth and soft. I highly recommend for anyone who wants to improve the texture and appearance of your hair. I really like the fragrance, too."
+      },
+      {
+        "user_id": "AFSKPY37N3C43SOI5IEXEK5JSIYA",
+        "product_id": "B08DHTJ25J",
+        "star_rating": 3,
+        "review_content": "I was very disappointed when I got this facial scrub. I had assumed it was like other scrubs I use but it wasn't. This is a powder which you need to mix with water to make a paste before you put it on your face. I have a tendency to like to use scrubs in the shower with me, so this extra step doesn't really work for me. As far as the scrubbing factor goes, it's ok. I didn't feel a real smoothing or softening of my skin after use the way I have with others. The biggest plus is the fragrance (i love the smell of oranges). I won't be repurchasing."
+      }
+    ]
+  },
+  {
+    "rank": 15,
+    "community_id": 13,
+    "size": 127,
+    "edges": 1748,
+    "density": 0.2185,
+    "mean_text_sim": 0.0655,
+    "mean_time_prox": 0.0296,
+    "mean_inconsistency": 0.2367,
+    "anomaly_score": 0.129,
+    "spam_users_in_comm": 0,
+    "spam_purity": 0.0,
+    "sample_users": [
+      "AE2JAYNEJ5REI7HJDMH5BMB4LHVQ",
+      "AE2ZXAMST4FA5PPG36CP4BFGVWJA",
+      "AE35ZZYBDQGL27LPO3N22QOV462A",
+      "AE3JNRQ376YEEWBJGWXVUIUZJDSQ",
+      "AE6MKXHT2YWXPMZU2CJDON7RKJKA",
+      "AE6YJEKU5YTRN7S6AOWQIQITAA4Q",
+      "AEAE2VKIYCVYGPH3EICB6SXUXWIA",
+      "AEBQRGIYH6FZ2MVWG5VGNKRZOGCA",
+      "AEC6IZVI2NGFBCIYVD4X5MDGB6DQ_1",
+      "AECHRVTLD4RD555SG5F2ADPPQHAQ"
+    ],
+    "sample_reviews": [
+      {
+        "user_id": "AGYAYQHJJJFI62C65J7JTHSERFOQ",
+        "product_id": "B0BV1FPZY6",
+        "star_rating": 2,
+        "review_content": "Not for my type of hair & scalp. I have curvy, thin, low porosity, bleach damaged hair & most moisturizing conditioners leave a heavy build up on my scalp & make my hair limp. That is exactly what happened with this mask too. The scent is light & kind of melon smelling & it spreads easily, but other than those 2 things, I did not like it."
+      },
+      {
+        "user_id": "AGYAYQHJJJFI62C65J7JTHSERFOQ",
+        "product_id": "B088KDK99V",
+        "star_rating": 1,
+        "review_content": "Almost 2/3 had holes & the elastic was torn or unraveled. Would not recommend or repurchase. Better quality from a plastic bag"
+      },
+      {
+        "user_id": "AGYAYQHJJJFI62C65J7JTHSERFOQ",
+        "product_id": "B01BRVADG6",
+        "star_rating": 5,
+        "review_content": "This oil is wonderful. Nice light scent. Faint pineapple almost. I add a little to my lotion & apply or massage into tired muscles. Makes shaved legs feel wonderful & works great for dry winter skin. Lasts a long time."
+      },
+      {
+        "user_id": "AGSW3IVICMUUGOSG6K4WIC2OAC2A",
+        "product_id": "B0BV1FPZY6",
+        "star_rating": 5,
+        "review_content": "Leaves your hair silky smooth!"
+      },
+      {
+        "user_id": "AGSW3IVICMUUGOSG6K4WIC2OAC2A",
+        "product_id": "B00NXEAGSG",
+        "star_rating": 5,
+        "review_content": "Gave this as a gift and my friend loved it! Especially getting two!! Would buy again :)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "graph_stats": {
+    "core_reviews": 49716,
+    "augmented_reviews": 50336,
+    "uu_nodes": 19059,
+    "uu_edges": 236924
+  },
+  "ground_truth_summary": {
+    "num_clusters": 8,
+    "total_spam_users": 160,
+    "total_spam_reviews": 620
+  },
+  "ablation_results": [
+    {
+      "model": "M1",
+      "num_communities_total": 102,
+      "num_communities_ge5": 57,
+      "PR_AUC": 0.096,
+      "P@100": 0.17,
+      "R@100": 0.1062,
+      "P@150": 0.1133,
+      "R@150": 0.1062,
+      "P@200": 0.085,
+      "R@200": 0.1062,
+      "Top8_Comm_Precision": 0.087,
+      "Top8_Comm_Recall": 0.25,
+      "Top8_Spam_Users_Found": 40,
+      "Total_GroundTruth_Spam_Users": 160
+    },
+    {
+      "model": "M2",
+      "num_communities_total": 97,
+      "num_communities_ge5": 52,
+      "PR_AUC": 0.2349,
+      "P@100": 0.39,
+      "R@100": 0.2437,
+      "P@150": 0.2933,
+      "R@150": 0.275,
+      "P@200": 0.315,
+      "R@200": 0.3937,
+      "Top8_Comm_Precision": 0.1501,
+      "Top8_Comm_Recall": 0.5,
+      "Top8_Spam_Users_Found": 80,
+      "Total_GroundTruth_Spam_Users": 160
+    },
+    {
+      "model": "M3",
+      "num_communities_total": 86,
+      "num_communities_ge5": 42,
+      "PR_AUC": 0.413,
+      "P@100": 0.47,
+      "R@100": 0.2938,
+      "P@150": 0.4067,
+      "R@150": 0.3812,
+      "P@200": 0.405,
+      "R@200": 0.5062,
+      "Top8_Comm_Precision": 0.428,
+      "Top8_Comm_Recall": 0.6312,
+      "Top8_Spam_Users_Found": 101,
+      "Total_GroundTruth_Spam_Users": 160
+    },
+    {
+      "model": "M4",
+      "num_communities_total": 67,
+      "num_communities_ge5": 24,
+      "PR_AUC": 0.4557,
+      "P@100": 0.42,
+      "R@100": 0.2625,
+      "P@150": 0.3733,
+      "R@150": 0.35,
+      "P@200": 0.4,
+      "R@200": 0.5,
+      "Top8_Comm_Precision": 0.3695,
+      "Top8_Comm_Recall": 1.0,
+      "Top8_Spam_Users_Found": 160,
+      "Total_GroundTruth_Spam_Users": 160
+    }
+  ]
+}

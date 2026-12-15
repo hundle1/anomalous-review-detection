@@ -1,0 +1,26 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environment & secrets
+.env
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Large datasets (stored on MinIO & Google Drive handover)
+data/
+outputs/handover/
+
+# Course lecture slides & local agent metadata
+*.pdf
+.agent/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

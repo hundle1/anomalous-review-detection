@@ -1,0 +1,22 @@
+[project]
+name = "anomalous-review-detection"
+version = "0.1.0"
+description = "Data Engineering (Bronze + Silver + EDA) for Anomalous Review Detection on E-commerce Platforms"
+requires-python = ">=3.11"
+dependencies = [
+    "boto3>=1.35.0",
+    "matplotlib>=3.9.0",
+    "networkx>=3.3",
+    "pandas>=2.2.3",
+    "psycopg[binary]>=3.2.3",
+    "pyarrow>=18.0.0",
+    "python-dotenv>=1.0.1",
+    "requests>=2.32.3",
+    "scikit-learn>=1.5.2",
+    "seaborn>=0.13.2",
+    "tqdm>=4.66.5",
+    "vaderSentiment>=3.3.2",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,77 @@
+{
+  "summary": {
+    "total_reviews": 87950,
+    "unique_users": 36498,
+    "unique_products": 38829,
+    "avg_reviews_per_user": 2.4097210806071567,
+    "median_reviews_per_user": 2.0,
+    "avg_reviews_per_product": 2.265059620386824,
+    "median_reviews_per_product": 1.0,
+    "word_min": 3,
+    "word_median": 27.0,
+    "word_mean": 49.263308698123936,
+    "word_p95": 166.0,
+    "word_max": 2511,
+    "min_date": "2002-12-27",
+    "max_date": "2023-08-28",
+    "rating_counts": {
+      "1": 9802,
+      "2": 5320,
+      "3": 8341,
+      "4": 12540,
+      "5": 51947
+    },
+    "rating_pcts": {
+      "1": 11.14,
+      "2": 6.05,
+      "3": 9.48,
+      "4": 14.26,
+      "5": 59.06
+    }
+  },
+  "graph_full": {
+    "label": "Full Silver",
+    "review_rows": 87950,
+    "user_nodes": 36498,
+    "product_nodes": 38829,
+    "total_nodes": 75327,
+    "total_edges": 87873,
+    "num_connected_components": 5130,
+    "lcc_nodes": 58327,
+    "lcc_users": 30346,
+    "lcc_products": 27981,
+    "lcc_edges": 75976,
+    "lcc_node_pct": 77.43,
+    "lcc_edge_pct": 86.46
+  },
+  "graph_prod_ge_2": {
+    "label": "Products >= 2 reviews",
+    "review_rows": 62781,
+    "user_nodes": 32067,
+    "product_nodes": 13660,
+    "total_nodes": 45727,
+    "total_edges": 62704,
+    "num_connected_components": 699,
+    "lcc_nodes": 43128,
+    "lcc_users": 30346,
+    "lcc_products": 12782,
+    "lcc_edges": 60777,
+    "lcc_node_pct": 94.32,
+    "lcc_edge_pct": 96.93
+  },
+  "graph_prod2_user2": {
+    "label": "Products >= 2 & Users >= 2",
+    "review_rows": 49716,
+    "user_nodes": 19002,
+    "product_nodes": 13109,
+    "total_nodes": 32111,
+    "total_edges": 49639,
+    "num_connected_components": 148,
+    "lcc_nodes": 31580,
+    "lcc_users": 18798,
+    "lcc_products": 12782,
+    "lcc_edges": 49229,
+    "lcc_node_pct": 98.35,
+    "lcc_edge_pct": 99.17
+  }
+}
